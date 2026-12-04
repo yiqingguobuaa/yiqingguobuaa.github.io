@@ -9,4 +9,4 @@ redirect_from:
 
 {% include base_path %}
 
-[View Online](https://drive.google.com/file/d/1oOVBcR-sJIv8DQbtmngcUdV7XqnGvptc/view?usp=drive_link)
+[View Online]({{ "/files/Yiqing-Guo-CV.pdf" | relative_url }})

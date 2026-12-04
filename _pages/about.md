@@ -9,7 +9,7 @@ redirect_from:
 
 Hi, my name is Yiqing Guo (Yiqing is pronounced like /Yee-Ching/). Currently, I am a Research Scientist at CSIRO, Australia. 
 I use remote sensing and machine learning to study agricultural, ecological and environmental problems.
-Please see my [Google Scholar](https://scholar.google.com.au/citations?hl=en&user=RIVnOZsAAAAJ&view_op=list_works&sortby=pubdate) and [CV](https://drive.google.com/file/d/1oOVBcR-sJIv8DQbtmngcUdV7XqnGvptc/view?usp=drive_link).
+Please see my [Google Scholar](https://scholar.google.com.au/citations?hl=en&user=RIVnOZsAAAAJ&view_op=list_works&sortby=pubdate) and [CV]({{ "/files/Yiqing-Guo-CV.pdf" | relative_url }}).
 
 I received my PhD degree from the University of New
 South Wales, Canberra Campus, in 2019. After one and a half years of industry experience, I joined the
@@ -115,27 +115,27 @@ I have authored/co-authored more than 20 peer-reviewed publications. My research
 
 ## Technical Reports
 
-[1] Lau, Ian; Ong, Cindy; Caccetta, Mike; **Guo, Yiqing**. A 10-Year Analysis of Landsat 8 Continental Imagery to Identify Candidate Sites for Optical Vicarious Calibration and Validation in Australia. Australia: CSIRO; 2023. csiro:EP2023-5606. https://doi.org/10.25919/dxg8-8w19
+[1] Lau, Ian; Ong, Cindy; Caccetta, Mike; **Guo, Yiqing**. A 10-Year Analysis of Landsat 8 Continental Imagery to Identify Candidate Sites for Optical Vicarious Calibration and Validation in Australia. Australia: CSIRO; 2023. csiro:EP2023-5606. <https://doi.org/10.25919/dxg8-8w19>
 
 ## Open Source Codes
 
 [4] **Y. Guo**, K. Mokany, S. R. Levick, J. Yang, and P. Moghadam (2025). Spatioformer. https://github.com/csiro-robotics/Spatioformer
 
-[3] Yang, Jinyan; Zhang, Haiyang; **Guo, Yiqing**; Donohue, Randall; McVicar, Tim; Ferrier, Simon; Muller, Warren; Lv, Xiaotao; Fang, Yunting; Wang, Xiaoguang; Reich, Peter; Han, Xingguo; & Mokany, Karel (2024): A framework to estimate nitrogen stable isotope ratio from satellite spectra. CSIRO. v1. Software. https://doi.org/10.25919/6ahe-e170
+[3] Yang, Jinyan; Zhang, Haiyang; **Guo, Yiqing**; Donohue, Randall; McVicar, Tim; Ferrier, Simon; Muller, Warren; Lv, Xiaotao; Fang, Yunting; Wang, Xiaoguang; Reich, Peter; Han, Xingguo; & Mokany, Karel (2024): A framework to estimate nitrogen stable isotope ratio from satellite spectra. CSIRO. v1. Software. <https://doi.org/10.25919/6ahe-e170>
 
-[2] Yang, Jinyan; **Guo, Yiqing**; Owers, Chris; Giljohann, Kate; Valavi, Roozbeh; Donohue, Randall; Williams, Kristen; Ferrier, Simon; & Mokany, Karel (2024): FACTE: A framework for dynamic assessments of terrestrial ecosystem condition. CSIRO. v1. Software. https://doi.org/10.25919/e6gt-hd02
+[2] Yang, Jinyan; **Guo, Yiqing**; Owers, Chris; Giljohann, Kate; Valavi, Roozbeh; Donohue, Randall; Williams, Kristen; Ferrier, Simon; & Mokany, Karel (2024): FACTE: A framework for dynamic assessments of terrestrial ecosystem condition. CSIRO. v1. Software. <https://doi.org/10.25919/e6gt-hd02>
 
 [1] **Yiqing Guo**, Xiuping Jia, David Paull (2018) TASVM: A domain-transfer support vector machine for classifier-level domain adaptation [Source Code]. https://doi.org/10.24433/CO.9d860e02-91b0-4a6a-850d-d4f52754ca33
 
 ## Published Datasets
 
-[4] **Guo, Yiqing**; Mokany, Karel; Levick, Shaun; Yang, Jinyan; & Moghadam, Peyman (2024): AusRichness: A machine learning ready dataset for plant species richness prediction in Australia. v1. CSIRO. Data Collection. https://doi.org/10.25919/7d5h-yp05
+[4] **Guo, Yiqing**; Mokany, Karel; Levick, Shaun; Yang, Jinyan; & Moghadam, Peyman (2024): AusRichness: A machine learning ready dataset for plant species richness prediction in Australia. v1. CSIRO. Data Collection. <https://doi.org/10.25919/7d5h-yp05>
 
-[3] Yang, Jinyan; **Guo, Yiqing**; Owers, Chris; Giljohann, Kate; Valavi, Roozbeh; Donohue, Randall; Williams, Kristen; Ferrier, Simon; & Mokany, Karel (2024): Annual terrestrial ecosystem condition score map for Australia derived using the FACTE framework: 100m, 2013-2022. v1. CSIRO. Data Collection. https://doi.org/10.25919/k5cv-ss32
+[3] Yang, Jinyan; **Guo, Yiqing**; Owers, Chris; Giljohann, Kate; Valavi, Roozbeh; Donohue, Randall; Williams, Kristen; Ferrier, Simon; & Mokany, Karel (2024): Annual terrestrial ecosystem condition score map for Australia derived using the FACTE framework: 100m, 2013-2022. v1. CSIRO. Data Collection. <https://doi.org/10.25919/k5cv-ss32>
 
-[2] Yang, Jinyan; Zhang, Haiyang; **Guo, Yiqing**; Donohue, Randall; McVicar, Tim; Ferrier, Simon; Muller, Warren; Lv, Xiaotao; Fang, Yunting; Wang, Xiaoguang; Reich, Peter; Han, Xingguo; & Mokany, Karel (2024): Global terrestrial plant nitrogen stable isotope ratio samples: 30m centroid of each 0.1 degree grid cell from 1984 to 2022. v1. CSIRO. Data Collection. https://doi.org/10.25919/7069-6855
+[2] Yang, Jinyan; Zhang, Haiyang; **Guo, Yiqing**; Donohue, Randall; McVicar, Tim; Ferrier, Simon; Muller, Warren; Lv, Xiaotao; Fang, Yunting; Wang, Xiaoguang; Reich, Peter; Han, Xingguo; & Mokany, Karel (2024): Global terrestrial plant nitrogen stable isotope ratio samples: 30m centroid of each 0.1 degree grid cell from 1984 to 2022. v1. CSIRO. Data Collection. <https://doi.org/10.25919/7069-6855>
 
-[1] Lau, Ian; Ong, Cindy; **Guo, Yiqing**; Caccetta, Mike; Squire, Geoffrey; & Woodcock, Robert (2023): Landsat 8 Continental Analysis of Australia. v1. CSIRO. Data Collection. https://doi.org/10.25919/25p4-5r08
+[1] Lau, Ian; Ong, Cindy; **Guo, Yiqing**; Caccetta, Mike; Squire, Geoffrey; & Woodcock, Robert (2023): Landsat 8 Continental Analysis of Australia. v1. CSIRO. Data Collection. <https://doi.org/10.25919/25p4-5r08>
 
 ## Theses
 
