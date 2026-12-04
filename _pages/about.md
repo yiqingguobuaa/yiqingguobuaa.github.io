@@ -115,17 +115,17 @@ I have authored/co-authored more than 20 peer-reviewed publications. My research
 
 ## Technical Reports
 
-[1] Lau, Ian; Ong, Cindy; Caccetta, Mike; **Guo, Yiqing**. A 10-Year Analysis of Landsat 8 Continental Imagery to Identify Candidate Sites for Optical Vicarious Calibration and Validation in Australia. Australia: CSIRO; 2023. csiro:EP2023-5606. <https://doi.org/10.25919/dxg8-8w19>
+[1] Lau, Ian; Ong, Cindy; Caccetta, Mike; **Guo, Yiqing**. [A 10-Year Analysis of Landsat 8 Continental Imagery to Identify Candidate Sites for Optical Vicarious Calibration and Validation in Australia](https://doi.org/10.25919/dxg8-8w19). Australia: CSIRO; 2023. csiro:EP2023-5606.
 
 ## Open Source Codes
 
-[4] **Y. Guo**, K. Mokany, S. R. Levick, J. Yang, and P. Moghadam (2025). Spatioformer. https://github.com/csiro-robotics/Spatioformer
+[4] **Y. Guo**, K. Mokany, S. R. Levick, J. Yang, and P. Moghadam (2025). [Spatioformer](https://github.com/csiro-robotics/Spatioformer).
 
-[3] Yang, Jinyan; Zhang, Haiyang; **Guo, Yiqing**; Donohue, Randall; McVicar, Tim; Ferrier, Simon; Muller, Warren; Lv, Xiaotao; Fang, Yunting; Wang, Xiaoguang; Reich, Peter; Han, Xingguo; & Mokany, Karel (2024): A framework to estimate nitrogen stable isotope ratio from satellite spectra. CSIRO. v1. Software. <https://doi.org/10.25919/6ahe-e170>
+[3] Yang, Jinyan; Zhang, Haiyang; **Guo, Yiqing**; Donohue, Randall; McVicar, Tim; Ferrier, Simon; Muller, Warren; Lv, Xiaotao; Fang, Yunting; Wang, Xiaoguang; Reich, Peter; Han, Xingguo; & Mokany, Karel (2024): [A framework to estimate nitrogen stable isotope ratio from satellite spectra](https://doi.org/10.25919/6ahe-e170). CSIRO. v1. Software.
 
-[2] Yang, Jinyan; **Guo, Yiqing**; Owers, Chris; Giljohann, Kate; Valavi, Roozbeh; Donohue, Randall; Williams, Kristen; Ferrier, Simon; & Mokany, Karel (2024): FACTE: A framework for dynamic assessments of terrestrial ecosystem condition. CSIRO. v1. Software. <https://doi.org/10.25919/e6gt-hd02>
+[2] Yang, Jinyan; **Guo, Yiqing**; Owers, Chris; Giljohann, Kate; Valavi, Roozbeh; Donohue, Randall; Williams, Kristen; Ferrier, Simon; & Mokany, Karel (2024): [FACTE: A framework for dynamic assessments of terrestrial ecosystem condition](https://doi.org/10.25919/e6gt-hd02). CSIRO. v1. Software.
 
-[1] **Yiqing Guo**, Xiuping Jia, David Paull (2018) TASVM: A domain-transfer support vector machine for classifier-level domain adaptation [Source Code]. https://doi.org/10.24433/CO.9d860e02-91b0-4a6a-850d-d4f52754ca33
+[1] **Yiqing Guo**, Xiuping Jia, David Paull (2018) [TASVM: A domain-transfer support vector machine for classifier-level domain adaptation](https://doi.org/10.24433/CO.9d860e02-91b0-4a6a-850d-d4f52754ca33) [Source Code].
 
 ## Published Datasets
 
