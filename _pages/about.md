@@ -8,19 +8,44 @@ redirect_from:
 ---
 
 Hi, my name is Yiqing Guo (Yiqing is pronounced like /Yee-Ching/). Currently, I am a Research Scientist at CSIRO, Australia. 
-My research focuses on developing and applying AI methods for remote sensing data interpretation and environmental monitoring.
+I use remote sensing and machine learning to study agricultural, ecological and environmental problems.
 Please see my [Google Scholar](https://scholar.google.com.au/citations?hl=en&user=RIVnOZsAAAAJ&view_op=list_works&sortby=pubdate) and [CV](https://drive.google.com/file/d/1oOVBcR-sJIv8DQbtmngcUdV7XqnGvptc/view?usp=drive_link).
 
 I received my PhD degree from the University of New
 South Wales, Canberra Campus, in 2019. After one and a half years of industry experience, I joined the
 Commonwealth Scientific and Industrial Research Organisation (CSIRO) in 2020, where
-I am now a Research Scientist with CSIRO Data61.
+I am now a Research Scientist with CSIRO Space and Astronomy.
 
 I have authored/co-authored more than 20 peer-reviewed publications. My research outcomes have been published in top journals such as _Remote Sens. Environ._, _ISPRS J. Photogramm. Remote Sens._, _IEEE Trans. Image Process._, _IEEE Trans. Geosci. Remote Sens._, and _IEEE Geosci. Remote Sens. Magazine_.
 
 **Contact me at yiqing.guo.buaa@gmail.com**
 
+## Experience
+
+- 2023–present, Research Scientist, CSIRO, Canberra, Australia
+- 2020–2023, Postdoctoral Research Fellow, CSIRO, Canberra, Australia
+- 2019–2020, Data Scientist, Australian National University, Canberra, Australia
+- 2019, Data Science Intern, National Innovation Centre, Sydney, Australia
+- 2018–2019, Tutor, University of New South Wales, Canberra, Australia
+
+## Education
+
+- 2015–2019, PhD, Remote Sensing, University of New South Wales, Canberra, Australia
+  - Supervisor: Prof. Xiuping Jia (Fellow, IEEE; Editor in Chief, IEEE TGRS)
+- 2012–2015, Master of Engineering, Remote Sensing, Beihang University, Beijing, China
+- 2008–2012, Bachelor of Engineering, Remote Sensing, Beihang University, Beijing, China
+
+## Services
+
+- 2024–present, Chair, IEEE GRSS Australian Capital Territory and New South Wales Joint Chapter
+- 2023, Chair, Geoscience and Remote Sensing Track, IEEE Region 10 Symposium (TENSYMP)
+- 2018–2019, Chair, IEEE GRSS University of New South Wales Canberra Student Chapter
+
 ## Journal Articles
+
+[23] D. Nguyen, **Y. Guo**, and J. Anstee (2026). On the role of observational representativeness in satellite-constrained calibration of lake temperature models. Science of Remote Sensing, 14, 100503.
+
+[22] L. B. Medina, D. Nguyen, K. Joehnk, **Y. Guo**, R. C. Deo, and S. Prasad (2026). Data-driven prediction of dissolved oxygen to identify fish kill factors: Case study in Redbank weir at Murrumbidgee River, Australia. Ecological Informatics, 95, 103778.
 
 [21] J. Yang, H. Zhang, **Y. Guo**, R. J. Donohue, T. R. McVicar, S. Ferrier, W. Müller, X. Lü, Y. Fang, X. Wang, P. B. Reich, X. Han, and K. Mokany (2025). Globally mapping the nitrogen stable isotope ratios of terrestrial vegetation from 1984 to 2022. Earth’s Future. 
 
